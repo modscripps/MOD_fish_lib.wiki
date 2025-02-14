@@ -1,0 +1,1 @@
+Steps to process a full deployment.
